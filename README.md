@@ -24,4 +24,5 @@ Cleaned data in Google Sheets, calculated Measures of Spread and created a Box P
 3. The distribution is concentrated, not widely spread - most households look similar
 
 ## Tools
-Google Sheets, Box Plot
+Google Sheets
+![Boxplot](boxplot.png)
