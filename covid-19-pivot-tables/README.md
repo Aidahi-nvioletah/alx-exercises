@@ -3,7 +3,7 @@
 This folder contains my pivot table exercise using COVID-19 data.
 
 ## Files
-- covid-19-pivot-tables.xlsx - Contains the distribution data and pivot table
+- pivot-tables.xlsx - Contains the distribution data and pivot table
 
 ## What I did
 - Cleaned and organised the COVID-19 patient data
